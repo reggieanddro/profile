@@ -2,8 +2,6 @@
 
 **Forward Deployed Engineer · 25+ YRS PAYING PROGRAMMERS → NOW SHIPPING MY OWN**
 
-USMC Veteran. TX DSHS #690. Frontline operator while Texas licensed ~14,000 consumable-hemp retail stores through a live THC-ban fight (KERA / Tribune Aug 2026). Receipts, not narrative. Not a coach.
-
 ---
 
 ![GitHub Stats](https://github-readme-stats.vercel.app/api?username=reggieanddro&show_icons=true&hide_border=true&title_color=c9ff3f&icon_color=c9ff3f&text_color=e6edf3&bg_color=0d1117&count_private=true)
