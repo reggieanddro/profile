@@ -4,8 +4,6 @@
 
 USMC Veteran. TX DSHS #690. Frontline operator while Texas licensed ~14,000 consumable-hemp retail stores through a live THC-ban fight (KERA / Tribune Aug 2026). Receipts, not narrative. Not a coach.
 
-**Mission:** Deschedule Cannabis sativa L · Grow, Sell, Heal · $1M EBITDA/mo · B-Quadrant ≤30hrs/wk active
-
 ---
 
 ![GitHub Stats](https://github-readme-stats.vercel.app/api?username=reggieanddro&show_icons=true&hide_border=true&title_color=c9ff3f&icon_color=c9ff3f&text_color=e6edf3&bg_color=0d1117&count_private=true)
